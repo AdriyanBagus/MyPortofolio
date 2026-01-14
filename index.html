@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Adriyan Bagus</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/simple-icons-font@v11/font/simple-icons.min.css" />
+    <script>
+      function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("active");
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav class="navbar">
+        <h2 class="logo">My Portfolio</h2>
+
+        <div class="nav-links" id="navLinks">
+          <!-- <a href="#home">Home</a> -->
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hallo, saya <span>Adriyan Bagus Krisnayandhi</span></h1>
+        <p>Web Developer | Laravel</p>
+      </div>
+      <div class="hero-img">
+        <img src="image\foto profile.jpeg" alt="Profile" />
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        Saya adalah seorang Web Developer yang fokus mengembangkan aplikasi web yang rapi, efisien, dan mudah 
+        digunakan. Laravel menjadi framework utama yang sering saya gunakan, namun saya 
+        juga terbiasa bekerja dengan Flask dan React. Dengan dasar HTML, CSS, dan JavaScript, 
+        saya senang mengubah ide menjadi aplikasi web yang fungsional dan memiliki pengalaman pengguna yang baik.
+      </p><br>
+      <p>
+        I am a Web Developer who focuses on building clean, efficient, and user-friendly web applications. Laravel is my main framework, but I am also comfortable working with Flask and React. With a strong foundation in HTML, CSS, and JavaScript, I enjoy turning ideas into functional web applications with a great user experience.
+      </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section gray">
+      <h2>Skills</h2>
+
+      <div class="skills-container">
+        <div class="skill-card html">
+          <i class="fab fa-html5"></i>
+          <span>HTML</span>
+        </div>
+
+        <div class="skill-card css">
+          <i class="fab fa-css3-alt"></i>
+          <span>CSS</span>
+        </div>
+
+        <div class="skill-card python">
+          <i class="fab fa-python"></i>
+          <span>Python</span>
+        </div>
+
+        <div class="skill-card js">
+          <i class="fab fa-js"></i>
+          <span>JavaScript</span>
+        </div>
+
+        <div class="skill-card php">
+          <i class="fab fa-php"></i>
+          <span>PHP</span>
+        </div>
+
+        <div class="skill-card laravel">
+          <i class="fab fa-laravel"></i>
+          <span>Laravel</span>
+        </div>
+
+        <div class="skill-card flask">
+          <i class="si si-flask"></i>
+          <span>Flask</span>
+        </div>
+
+        <div class="skill-card mysql">
+          <i class="si si-mysql"></i>
+          <span>MySQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools -->
+    <section id="tools" class="section">
+      <h2>Tools</h2>
+      <p class="tools-desc">Tools yang biasa saya gunakan</p>
+
+      <div class="tools-container">
+        <div class="tool-card vscode">
+          <i class="si si-visualstudiocode"></i>
+          <span>VS Code</span>
+        </div>
+
+        <div class="tool-card laragon">
+          <i class="fas fa-server"></i>
+          <span>Laragon</span>
+        </div>
+
+        <div class="tool-card postman">
+          <i class="si si-postman"></i>
+          <span>Postman</span>
+        </div>
+
+        <div class="tool-card canva">
+          <i class="si si-canva"></i>
+          <span>Canva</span>
+        </div>
+
+        <div class="tool-card figma">
+          <i class="si si-figma"></i>
+          <span>Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="project-wrapper">
+        <button class="slide-btn left" onclick="slideLeft()">&#10094;</button>
+
+        <div class="project-slider" id="projectSlider">
+          <div class="project-card">
+            <img src="image/illedin.png" alt="Sistem Akreditasi" />
+            <h3>Sistem Akreditasi</h3>
+            <p>Laravel-based accreditation management system.</p>
+          </div>
+
+          <div class="project-card">
+            <img src="image/ormawaconnect.png" alt="UKM Recommendation" />
+            <h3>UKM Recommendation</h3>
+            <p>Content-Based Filtering dengan TF-IDF.</p>
+          </div>
+
+          <div class="project-card">
+            <img src="image/Trashcare.png" alt="Dashboard Flutter" />
+            <h3>Dashboard Flutter</h3>
+            <p>Visualisasi data menggunakan fl_chart.</p>
+          </div>
+
+          <div class="project-card">
+            <img src="image/travelphoria.png" alt="Portfolio" />
+            <h3>Web Portfolio</h3>
+            <p>Personal portfolio responsive.</p>
+          </div>
+        </div>
+
+        <button class="slide-btn right" onclick="slideRight()">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section gray">
+      <h2>Contact Me</h2>
+      <p class="contact-desc">Hubungi saya melalui platform berikut</p>
+
+      <div class="contact-container">
+        <a
+          href="https://wa.me/6281228243027"
+          target="_blank"
+          class="contact-card whatsapp">
+          <i class="fab fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <a
+          href="https://instagram.com/rynnnn26"
+          target="_blank"
+          class="contact-card instagram">
+          <i class="fab fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+
+        <a
+          href="https://github.com/adriyanbagus"
+          target="_blank"
+          class="contact-card github">
+          <i class="fab fa-github"></i>
+          <span>GitHub</span>
+        </a>
+
+        <a
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=adriyanbagus26@gmail.com"
+          class="contact-card email">
+          <i class="fas fa-envelope"></i>
+          <span>Email</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Adriyan Bagus. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

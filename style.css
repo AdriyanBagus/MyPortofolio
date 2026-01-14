@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Navbar */
+header {
+  background: #111;
+  padding: 15px 50px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #fff;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+
+.logo {
+  color: #fff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00adb5;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 80px 50px;
+  background: linear-gradient(135deg, #00adb5, #393e46);
+  color: #fff;
+}
+
+.hero-text h1 span {
+  color: #ffd369;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background: #ffd369;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.hero-img {
+  width: 280px;
+  height: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* kunci utama */
+  object-position: top;
+}
+
+/* Section */
+.section {
+  padding: 70px 50px;
+  text-align: center;
+}
+
+.gray {
+  background: #f5f5f5;
+}
+
+/* Skills */
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(4, 150px); /* ← jumlah kolom */
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill-card {
+  width: 150px;
+  height: 120px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+  color: #333;
+}
+
+.skill-card i {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.skill-card span {
+  font-weight: 600;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  color: #fff;
+}
+
+/* Warna skill */
+.html:hover {
+  background: #e34f26;
+}
+.css:hover {
+  background: #1572b6;
+}
+.python:hover {
+  background: #3776ab;
+}
+.js:hover {
+  background: #f7df1e;
+  color: #000;
+}
+.laravel:hover {
+  background: #ff2d20;
+}
+.flask:hover {
+  background: #000;
+}
+.mysql:hover {
+  background: #00758f;
+}
+.php:hover {
+  background: #777bb4;
+}
+
+/* Tools */
+
+.tools-desc {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.tools-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.tool-card {
+  width: 160px;
+  height: 130px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.tool-card i {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.tool-card span {
+  font-weight: 600;
+}
+
+.tool-card:hover {
+  transform: translateY(-10px);
+  color: #fff;
+}
+
+/* Warna Tool */
+.vscode:hover {
+  background: #007acc;
+}
+.laragon:hover {
+  background: #2c3e50;
+}
+.postman:hover {
+  background: #ff6c37;
+}
+.canva:hover {
+  background: #00c4cc;
+}
+.figma:hover {
+  background: #a259ff;
+}
+
+/* Projects */
+.project-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.project-slider {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc(50% - 15px); /* 2 per tampilan */
+  gap: 30px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  padding: 20px 10px;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.project-card img {
+  width: 94%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Slider Buttons */
+.slide-btn {
+  background: #00adb5;
+  color: #fff;
+  border: none;
+  font-size: 22px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: absolute;
+  z-index: 10;
+}
+
+.slide-btn.left {
+  left: -20px;
+}
+
+.slide-btn.right {
+  right: -20px;
+}
+
+/* Contact */
+.contact-desc {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.contact-card {
+  width: 180px;
+  height: 140px;
+  background: #fff;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.contact-card i {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.contact-card span {
+  font-weight: 600;
+}
+
+/* Hover Effect */
+.contact-card:hover {
+  transform: translateY(-10px);
+  color: #fff;
+}
+
+/* Platform Colors */
+.contact-card.whatsapp:hover {
+  background: #25d366;
+}
+
+.contact-card.instagram:hover {
+  background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.contact-card.github:hover {
+  background: #24292e;
+}
+.contact-card.email:hover {
+  background: #ea4335;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #111;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 0;
+    display: none;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-img {
+    width: 240px;
+    height: 320px;
+  }
+
+  .skills-container {
+    grid-template-columns: repeat(2, 150px);
+  }
+
+  .project-slider {
+    grid-auto-columns: 100%;
+    overflow-x: auto; /* ⬅ WAJIB */
+    scroll-snap-type: x mandatory;
+  }
+
+  .project-card {
+    scroll-snap-align: start;
+  }
+
+  .slide-btn {
+    display: none;
+  }
+}
